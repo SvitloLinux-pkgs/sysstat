@@ -1,0 +1,1 @@
+LC_ALL=C TZ=GMT ./sar -P ALL -f ${T_SRCDIR}/tests/data-ukwn > tests/out.sar-data-ukwn.tmp && diff -u ${T_SRCDIR}/tests/expected.sar-data-ukwn tests/out.sar-data-ukwn.tmp
